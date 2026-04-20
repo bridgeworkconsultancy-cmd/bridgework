@@ -1,0 +1,1015 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BridgeWork Consultancy — Your Gateway to European Careers</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --gold:#B8860B;--gold-mid:#C9950F;--gold-light:#F0DFA0;--gold-pale:#FDFBF0;
+  --navy:#0B1622;--navy-mid:#162032;--navy-soft:#1E2E42;
+  --cream:#FAF8F3;--cream-dark:#F0EDE3;--cream-mid:#E8E4D8;
+  --text:#1A1512;--text-muted:#5C5448;--text-light:#9A9080;
+  --white:#FFFFFF;
+  --border-gold:rgba(184,134,11,0.2);--border-gold-strong:rgba(184,134,11,0.45);
+  --radius:10px;--radius-lg:16px;
+}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',sans-serif;background:var(--cream);color:var(--text);line-height:1.6;overflow-x:hidden}
+
+/* ── NAV ── */
+nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(11,22,34,0.96);backdrop-filter:blur(12px);border-bottom:1px solid rgba(184,134,11,0.15)}
+.nav-inner{max-width:1100px;margin:0 auto;padding:0 32px;display:flex;align-items:center;justify-content:space-between;height:68px}
+.nav-logo{font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:600;color:var(--white);letter-spacing:0.5px;cursor:pointer}
+.nav-logo span{color:var(--gold-mid)}
+.nav-links{display:flex;gap:32px;list-style:none}
+.nav-links a{font-size:13px;font-weight:400;color:rgba(255,255,255,0.6);text-decoration:none;letter-spacing:0.3px;transition:color 0.2s;cursor:pointer}
+.nav-links a:hover,.nav-links a.active{color:var(--gold-light)}
+.nav-cta{background:var(--gold);color:var(--white);border:none;padding:9px 20px;border-radius:6px;font-family:'DM Sans',sans-serif;font-size:13px;font-weight:500;cursor:pointer;transition:background 0.2s}
+.nav-cta:hover{background:var(--gold-mid)}
+.nav-hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:4px}
+.nav-hamburger span{display:block;width:22px;height:1.5px;background:rgba(255,255,255,0.7);transition:all 0.3s}
+@media(max-width:768px){
+  .nav-links{display:none;position:fixed;top:68px;left:0;right:0;background:rgba(11,22,34,0.98);flex-direction:column;padding:24px 32px;gap:20px;border-bottom:1px solid rgba(184,134,11,0.15)}
+  .nav-links.open{display:flex}
+  .nav-cta{display:none}
+  .nav-hamburger{display:flex}
+}
+
+/* ── PAGES ── */
+.page{display:none;min-height:100vh}
+.page.active{display:block}
+
+/* ── HERO ── */
+.hero{background:var(--navy);min-height:100vh;display:flex;flex-direction:column;justify-content:center;position:relative;overflow:hidden;padding-top:68px}
+.hero-bg{position:absolute;inset:0;overflow:hidden}
+.hero-grid{position:absolute;inset:0;background-image:linear-gradient(rgba(184,134,11,0.04) 1px,transparent 1px),linear-gradient(90deg,rgba(184,134,11,0.04) 1px,transparent 1px);background-size:60px 60px}
+.hero-glow{position:absolute;width:600px;height:600px;border-radius:50%;background:radial-gradient(circle,rgba(184,134,11,0.08) 0%,transparent 70%);top:-100px;right:-100px}
+.hero-glow2{position:absolute;width:400px;height:400px;border-radius:50%;background:radial-gradient(circle,rgba(184,134,11,0.05) 0%,transparent 70%);bottom:-50px;left:10%}
+.hero-content{position:relative;z-index:2;max-width:1100px;margin:0 auto;padding:80px 32px 100px}
+.hero-eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--gold-mid);margin-bottom:24px;font-weight:500}
+.hero-eyebrow::before{content:'';display:block;width:32px;height:1px;background:var(--gold)}
+.hero-h1{font-family:'Cormorant Garamond',serif;font-size:clamp(42px,6vw,76px);font-weight:600;color:var(--white);line-height:1.05;margin-bottom:8px}
+.hero-h1 em{font-style:italic;color:var(--gold-light)}
+.hero-sub{font-size:16px;color:rgba(255,255,255,0.5);font-weight:300;max-width:520px;margin-bottom:44px;line-height:1.7}
+.hero-actions{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:0}
+.btn-primary{background:var(--gold);color:var(--white);border:none;padding:14px 28px;border-radius:8px;font-family:'DM Sans',sans-serif;font-size:14px;font-weight:500;cursor:pointer;transition:all 0.2s;letter-spacing:0.2px}
+.btn-primary:hover{background:var(--gold-mid);transform:translateY(-1px)}
+.btn-outline{background:transparent;color:rgba(255,255,255,0.75);border:1px solid rgba(255,255,255,0.2);padding:14px 28px;border-radius:8px;font-family:'DM Sans',sans-serif;font-size:14px;cursor:pointer;transition:all 0.2s}
+.btn-outline:hover{border-color:rgba(184,134,11,0.5);color:var(--gold-light)}
+.hero-stats{display:flex;gap:0;border-top:1px solid rgba(255,255,255,0.08)}
+.hero-stat{padding:24px 36px 0 0;flex:1}
+.hero-stat:not(:last-child){border-right:1px solid rgba(255,255,255,0.08);margin-right:36px}
+.hero-stat .num{font-family:'Cormorant Garamond',serif;font-size:32px;font-weight:600;color:var(--white)}
+.hero-stat .lbl{font-size:12px;color:rgba(255,255,255,0.4);margin-top:2px;font-weight:300}
+.hero-scroll{position:absolute;bottom:32px;left:50%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:8px;color:rgba(255,255,255,0.3);font-size:11px;letter-spacing:2px;text-transform:uppercase}
+.hero-scroll-line{width:1px;height:40px;background:linear-gradient(to bottom,rgba(184,134,11,0.5),transparent);animation:scrollpulse 2s ease-in-out infinite}
+@keyframes scrollpulse{0%,100%{opacity:0.4}50%{opacity:1}}
+
+/* ── SECTIONS ── */
+.section{padding:96px 32px;max-width:1100px;margin:0 auto}
+.section-sm{padding:64px 32px;max-width:1100px;margin:0 auto}
+.eyebrow{font-size:10px;letter-spacing:3.5px;text-transform:uppercase;color:var(--gold);font-weight:500;margin-bottom:10px}
+.heading{font-family:'Cormorant Garamond',serif;font-size:clamp(28px,4vw,44px);font-weight:600;color:var(--navy);line-height:1.15;margin-bottom:12px}
+.subhead{font-size:15px;color:var(--text-muted);font-weight:300;line-height:1.7;max-width:520px}
+
+/* ── HOME: WHY BRIDGEWORK ── */
+.why-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;margin-top:48px}
+.why-card{background:var(--white);border:0.5px solid var(--border-gold);border-radius:var(--radius-lg);padding:28px;transition:border-color 0.2s,transform 0.2s}
+.why-card:hover{border-color:var(--border-gold-strong);transform:translateY(-2px)}
+.why-icon{width:44px;height:44px;background:var(--gold-pale);border:1px solid var(--border-gold-strong);border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:20px;margin-bottom:16px}
+.why-title{font-weight:500;font-size:16px;color:var(--navy);margin-bottom:6px}
+.why-text{font-size:13px;color:var(--text-muted);line-height:1.65;font-weight:300}
+
+/* ── HOME: DESTINATIONS ── */
+.dest-strip{background:var(--navy);padding:80px 32px}
+.dest-inner{max-width:1100px;margin:0 auto}
+.dest-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:48px}
+.dest-card{border:0.5px solid rgba(184,134,11,0.2);border-radius:var(--radius-lg);padding:32px;position:relative;overflow:hidden;transition:border-color 0.2s}
+.dest-card:hover{border-color:rgba(184,134,11,0.5)}
+.dest-flag{font-size:36px;margin-bottom:16px}
+.dest-country{font-family:'Cormorant Garamond',serif;font-size:28px;color:var(--white);font-weight:600;margin-bottom:6px}
+.dest-desc{font-size:13px;color:rgba(255,255,255,0.45);font-weight:300;line-height:1.6;margin-bottom:20px}
+.dest-tags{display:flex;flex-wrap:wrap;gap:6px}
+.dest-tag{background:rgba(184,134,11,0.12);border:1px solid rgba(184,134,11,0.25);border-radius:20px;padding:4px 12px;font-size:11px;color:var(--gold-light);font-weight:400}
+.dest-badge{position:absolute;top:16px;right:16px;background:rgba(184,134,11,0.2);border:1px solid rgba(184,134,11,0.3);border-radius:4px;padding:3px 8px;font-size:10px;color:var(--gold-light);font-weight:500;letter-spacing:1px;text-transform:uppercase}
+@media(max-width:600px){.dest-grid{grid-template-columns:1fr}}
+
+/* ── HOME: TESTIMONIALS ── */
+.testimonial-strip{background:var(--cream-dark);padding:80px 32px}
+.testimonial-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px;margin-top:48px;max-width:1100px;margin-left:auto;margin-right:auto}
+.tcard{background:var(--white);border:0.5px solid var(--border-gold);border-radius:var(--radius-lg);padding:28px}
+.tcard-quote{font-family:'Cormorant Garamond',serif;font-size:17px;color:var(--navy);line-height:1.55;margin-bottom:20px;font-style:italic}
+.tcard-author{display:flex;align-items:center;gap:12px}
+.tcard-avatar{width:40px;height:40px;border-radius:50%;background:var(--gold-pale);border:1.5px solid var(--border-gold-strong);display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:500;color:var(--gold);flex-shrink:0}
+.tcard-name{font-weight:500;font-size:13px;color:var(--navy)}
+.tcard-role{font-size:12px;color:var(--text-light);font-weight:300}
+
+/* ── HOW IT WORKS ── */
+.process-page{padding-top:68px}
+.process-hero{background:var(--navy);padding:80px 32px 64px}
+.process-hero-inner{max-width:1100px;margin:0 auto}
+.process-body{max-width:800px;margin:0 auto;padding:64px 32px}
+.step-card{background:var(--white);border:0.5px solid var(--border-gold);border-radius:var(--radius-lg);margin-bottom:16px;overflow:hidden}
+.step-card:hover{border-color:var(--border-gold-strong)}
+.step-header{padding:20px 24px;display:flex;align-items:center;gap:16px;cursor:pointer;transition:background 0.15s}
+.step-header:hover{background:var(--gold-pale)}
+.step-num{width:40px;height:40px;border-radius:50%;background:var(--gold-pale);border:1.5px solid var(--border-gold-strong);display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:500;color:var(--gold);flex-shrink:0}
+.step-num.final{background:var(--gold);color:var(--white);border-color:var(--gold)}
+.step-num.half{background:var(--cream-dark);border-color:var(--cream-mid);color:var(--text-muted);font-size:11px}
+.step-info{flex:1}
+.step-title{font-weight:500;font-size:15px;color:var(--navy);line-height:1.3}
+.step-tag{font-size:12px;color:var(--text-light);margin-top:3px;font-weight:300}
+.step-toggle{width:24px;height:24px;border-radius:50%;background:var(--cream-dark);display:flex;align-items:center;justify-content:center;font-size:10px;color:var(--text-muted);transition:transform 0.25s,background 0.2s;flex-shrink:0}
+.step-toggle.open{transform:rotate(180deg);background:var(--gold-pale);color:var(--gold)}
+.step-body{max-height:0;overflow:hidden;transition:max-height 0.4s ease}
+.step-body.open{max-height:700px}
+.step-body-inner{padding:0 24px 24px;border-top:0.5px solid var(--border-gold)}
+.step-body-inner pt{display:block;height:16px}
+.info-item{display:flex;gap:10px;margin-top:12px;font-size:13px}
+.info-dot{width:6px;height:6px;border-radius:50%;background:var(--gold);margin-top:7px;flex-shrink:0}
+.info-text{color:var(--text-muted);line-height:1.6}
+.info-text strong{color:var(--text);font-weight:500}
+.doc-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:16px}
+.doc-item{background:var(--cream);border:0.5px solid var(--border-gold);border-radius:7px;padding:8px 12px;font-size:12px;color:var(--text-muted);display:flex;align-items:center;gap:8px}
+.doc-item::before{content:'';width:5px;height:5px;border-radius:50%;background:var(--gold);flex-shrink:0}
+.pct-section{margin-top:16px;background:var(--gold-pale);border:1px solid var(--border-gold);border-radius:8px;padding:14px 16px}
+.pct-top{display:flex;justify-content:space-between;font-size:12px;color:var(--text-muted);margin-bottom:8px}
+.pct-top strong{color:var(--navy);font-weight:500}
+.pct-bar{height:6px;background:rgba(184,134,11,0.15);border-radius:3px;overflow:hidden}
+.pct-fill{height:100%;background:var(--gold);border-radius:3px}
+.highlight-note{background:var(--gold-pale);border-left:3px solid var(--gold);border-radius:0 8px 8px 0;padding:12px 16px;font-size:13px;color:#6B4F00;margin-top:16px;line-height:1.6}
+.step-summary{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:40px}
+.sum-card{background:var(--white);border:0.5px solid var(--border-gold);border-radius:var(--radius);padding:18px}
+.sum-num{font-family:'Cormorant Garamond',serif;font-size:28px;color:var(--navy);font-weight:600}
+.sum-lbl{font-size:12px;color:var(--text-light);margin-top:2px;font-weight:300}
+.sum-detail{font-size:11px;color:var(--gold);margin-top:6px;font-weight:500}
+
+/* ── JOBS PAGE ── */
+.jobs-page{padding-top:68px}
+.jobs-hero{background:var(--navy);padding:80px 32px 64px}
+.jobs-grid{max-width:900px;margin:0 auto;padding:64px 32px}
+.job-card{background:var(--white);border:0.5px solid var(--border-gold);border-radius:var(--radius-lg);padding:28px;margin-bottom:16px;display:flex;justify-content:space-between;align-items:flex-start;gap:24px;transition:border-color 0.2s,transform 0.2s}
+.job-card:hover{border-color:var(--border-gold-strong);transform:translateX(4px)}
+.job-left{}
+.job-title{font-family:'Cormorant Garamond',serif;font-size:22px;color:var(--navy);font-weight:600;margin-bottom:6px}
+.job-desc{font-size:13px;color:var(--text-muted);font-weight:300;line-height:1.6;margin-bottom:12px}
+.job-tags{display:flex;flex-wrap:wrap;gap:6px}
+.job-tag{background:var(--cream);border:0.5px solid var(--border-gold);border-radius:20px;padding:3px 12px;font-size:11px;color:var(--text-muted)}
+.job-tag.good{background:rgba(184,134,11,0.08);border-color:rgba(184,134,11,0.25);color:var(--gold)}
+.job-right{flex-shrink:0;text-align:right}
+.job-apply-btn{background:var(--gold);color:var(--white);border:none;padding:10px 20px;border-radius:7px;font-family:'DM Sans',sans-serif;font-size:13px;font-weight:500;cursor:pointer;transition:background 0.2s;white-space:nowrap}
+.job-apply-btn:hover{background:var(--gold-mid)}
+.included-strip{background:var(--navy);padding:64px 32px}
+.included-inner{max-width:900px;margin:0 auto}
+.included-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-top:40px}
+.inc-card{border:0.5px solid rgba(184,134,11,0.2);border-radius:var(--radius);padding:22px}
+.inc-icon{font-size:24px;margin-bottom:12px}
+.inc-title{font-weight:500;font-size:14px;color:var(--white);margin-bottom:4px}
+.inc-desc{font-size:12px;color:rgba(255,255,255,0.4);font-weight:300;line-height:1.5}
+.savings-card{background:rgba(184,134,11,0.08);border:1px solid rgba(184,134,11,0.25);border-radius:var(--radius-lg);padding:28px;margin-top:20px}
+.savings-title{font-family:'Cormorant Garamond',serif;font-size:22px;color:var(--white);margin-bottom:8px}
+.savings-text{font-size:13px;color:rgba(255,255,255,0.5);font-weight:300;line-height:1.65}
+@media(max-width:600px){.job-card{flex-direction:column}.job-right{text-align:left}}
+
+/* ── ABOUT PAGE ── */
+.about-page{padding-top:68px}
+.about-hero{background:var(--navy);padding:80px 32px 64px}
+.about-body{max-width:900px;margin:0 auto;padding:64px 32px}
+.about-story{display:grid;grid-template-columns:1fr 1fr;gap:48px;margin-bottom:72px;align-items:start}
+.about-story-text{}
+.about-story-text p{font-size:15px;color:var(--text-muted);font-weight:300;line-height:1.75;margin-bottom:16px}
+.about-values{margin-top:8px}
+.about-val{display:flex;gap:12px;margin-bottom:16px;align-items:flex-start}
+.about-val-dot{width:8px;height:8px;border-radius:50%;background:var(--gold);margin-top:7px;flex-shrink:0}
+.about-val-text{font-size:14px;color:var(--text-muted);line-height:1.6}
+.about-val-text strong{color:var(--navy);font-weight:500}
+.about-founders{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.founder-card{background:var(--white);border:0.5px solid var(--border-gold);border-radius:var(--radius-lg);padding:28px;text-align:center}
+.founder-avatar{width:72px;height:72px;border-radius:50%;background:var(--gold-pale);border:2px solid var(--border-gold-strong);display:flex;align-items:center;justify-content:center;font-family:'Cormorant Garamond',serif;font-size:26px;color:var(--gold);font-weight:600;margin:0 auto 16px}
+.founder-name{font-family:'Cormorant Garamond',serif;font-size:22px;color:var(--navy);font-weight:600;margin-bottom:4px}
+.founder-role{font-size:12px;color:var(--text-light);font-weight:300;margin-bottom:12px;letter-spacing:0.5px;text-transform:uppercase}
+.founder-bio{font-size:13px;color:var(--text-muted);line-height:1.6;font-weight:300}
+.about-promise{background:var(--navy);border-radius:var(--radius-lg);padding:40px;margin-top:16px}
+.about-promise-title{font-family:'Cormorant Garamond',serif;font-size:28px;color:var(--white);margin-bottom:16px}
+.about-promise-text{font-size:14px;color:rgba(255,255,255,0.5);font-weight:300;line-height:1.75}
+@media(max-width:680px){.about-story{grid-template-columns:1fr}.about-founders{grid-template-columns:1fr}}
+
+/* ── CONTACT PAGE ── */
+.contact-page{padding-top:68px}
+.contact-hero{background:var(--navy);padding:80px 32px 64px}
+.contact-body{max-width:900px;margin:0 auto;padding:64px 32px;display:grid;grid-template-columns:1fr 1.4fr;gap:48px;align-items:start}
+.contact-info{}
+.contact-info-title{font-family:'Cormorant Garamond',serif;font-size:26px;color:var(--navy);margin-bottom:20px}
+.contact-method{display:flex;gap:14px;align-items:flex-start;margin-bottom:20px}
+.contact-method-icon{width:40px;height:40px;background:var(--gold-pale);border:1px solid var(--border-gold-strong);border-radius:9px;display:flex;align-items:center;justify-content:center;font-size:16px;flex-shrink:0}
+.contact-method-title{font-weight:500;font-size:13px;color:var(--navy);margin-bottom:2px}
+.contact-method-val{font-size:13px;color:var(--text-muted);font-weight:300}
+.contact-method-val a{color:var(--gold);text-decoration:none}
+.whatsapp-btn{display:flex;align-items:center;gap:10px;background:#25D366;color:var(--white);border:none;border-radius:8px;padding:12px 20px;font-family:'DM Sans',sans-serif;font-size:14px;font-weight:500;cursor:pointer;width:100%;justify-content:center;margin-top:8px;transition:background 0.2s}
+.whatsapp-btn:hover{background:#1da851}
+.form-card{background:var(--white);border:0.5px solid var(--border-gold);border-radius:var(--radius-lg);padding:32px}
+.form-title{font-family:'Cormorant Garamond',serif;font-size:22px;color:var(--navy);margin-bottom:4px}
+.form-sub{font-size:13px;color:var(--text-muted);font-weight:300;margin-bottom:24px}
+.form-group{margin-bottom:16px}
+.form-label{font-size:12px;font-weight:500;color:var(--navy);margin-bottom:6px;display:block;letter-spacing:0.3px}
+.form-input,.form-select,.form-textarea{width:100%;border:0.5px solid var(--cream-mid);border-radius:7px;padding:10px 14px;font-family:'DM Sans',sans-serif;font-size:13px;color:var(--text);background:var(--cream);outline:none;transition:border-color 0.2s}
+.form-input:focus,.form-select:focus,.form-textarea:focus{border-color:var(--border-gold-strong);background:var(--white)}
+.form-textarea{resize:vertical;min-height:90px;line-height:1.6}
+.form-select{cursor:pointer;appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M0 0l5 6 5-6z' fill='%239A9080'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 12px center}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.form-submit{width:100%;background:var(--gold);color:var(--white);border:none;padding:13px;border-radius:8px;font-family:'DM Sans',sans-serif;font-size:14px;font-weight:500;cursor:pointer;transition:all 0.2s;margin-top:8px;letter-spacing:0.2px}
+.form-submit:hover{background:var(--gold-mid)}
+.form-note{font-size:11px;color:var(--text-light);text-align:center;margin-top:10px;font-weight:300}
+.form-success{display:none;background:rgba(37,211,102,0.08);border:1px solid rgba(37,211,102,0.25);border-radius:8px;padding:16px;text-align:center;font-size:14px;color:#1a7a3a;margin-top:12px}
+@media(max-width:700px){.contact-body{grid-template-columns:1fr}.form-row{grid-template-columns:1fr}}
+
+/* ── FOOTER ── */
+footer{background:var(--navy);padding:48px 32px 32px;border-top:1px solid rgba(184,134,11,0.1)}
+.footer-inner{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:2fr 1fr 1fr;gap:40px;margin-bottom:40px}
+.footer-brand-name{font-family:'Cormorant Garamond',serif;font-size:22px;color:var(--white);font-weight:600;margin-bottom:8px}
+.footer-brand-name span{color:var(--gold-mid)}
+.footer-tagline{font-size:13px;color:rgba(255,255,255,0.35);font-weight:300;line-height:1.65;max-width:280px}
+.footer-col-title{font-size:11px;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,0.3);margin-bottom:16px;font-weight:500}
+.footer-links{list-style:none}
+.footer-links li{margin-bottom:10px}
+.footer-links a{font-size:13px;color:rgba(255,255,255,0.45);text-decoration:none;cursor:pointer;transition:color 0.2s;font-weight:300}
+.footer-links a:hover{color:var(--gold-light)}
+.footer-bottom{border-top:1px solid rgba(255,255,255,0.06);padding-top:24px;display:flex;justify-content:space-between;align-items:center;flex-wrap:gap}
+.footer-bottom p{font-size:12px;color:rgba(255,255,255,0.25);font-weight:300}
+@media(max-width:680px){.footer-inner{grid-template-columns:1fr}}
+
+/* ── ANIMATIONS ── */
+@keyframes fadein{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+.fade-in{animation:fadein 0.6s ease forwards}
+.fade-in-d1{animation-delay:0.1s;opacity:0}
+.fade-in-d2{animation-delay:0.2s;opacity:0}
+.fade-in-d3{animation-delay:0.35s;opacity:0}
+.fade-in-d4{animation-delay:0.5s;opacity:0}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-inner">
+    <div class="nav-logo" onclick="showPage('home')">Bridge<span>Work</span></div>
+    <ul class="nav-links" id="navLinks">
+      <li><a onclick="showPage('home')" id="nav-home" class="active">Home</a></li>
+      <li><a onclick="showPage('process')" id="nav-process">How It Works</a></li>
+      <li><a onclick="showPage('jobs')" id="nav-jobs">Jobs</a></li>
+      <li><a onclick="showPage('about')" id="nav-about">About Us</a></li>
+      <li><a onclick="showPage('contact')" id="nav-contact">Contact</a></li>
+    </ul>
+    <button class="nav-cta" onclick="showPage('contact')">Apply Now</button>
+    <div class="nav-hamburger" onclick="toggleMenu()" id="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</nav>
+
+<!-- ══════════════════════════════════════════
+     PAGE: HOME
+══════════════════════════════════════════ -->
+<div class="page active" id="page-home">
+
+  <div class="hero">
+    <div class="hero-bg">
+      <div class="hero-grid"></div>
+      <div class="hero-glow"></div>
+      <div class="hero-glow2"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-eyebrow fade-in">India's Bridge to European Careers</div>
+      <h1 class="hero-h1 fade-in fade-in-d1">Your New Life in<br><em>Europe Starts Here</em></h1>
+      <p class="hero-sub fade-in fade-in-d2">BridgeWork Consultancy connects skilled Indian workers with verified employers in Poland and Germany — handling everything from work permits to visa, start to finish.</p>
+      <div class="hero-actions fade-in fade-in-d3">
+        <button class="btn-primary" onclick="showPage('contact')">Apply Now</button>
+        <button class="btn-outline" onclick="showPage('process')">See How It Works</button>
+      </div>
+
+    </div>
+    <div class="hero-scroll"><div class="hero-scroll-line"></div></div>
+  </div>
+
+  <!-- Why BridgeWork -->
+  <div class="section">
+    <div class="eyebrow">Why choose us</div>
+    <div class="heading">We do the hard work,<br>you just show up</div>
+    <p class="subhead">From the first document to your first day at work — we are with you every step of the way.</p>
+    <div class="why-grid">
+      <div class="why-card">
+        <div class="why-icon">🤝</div>
+        <div class="why-title">Verified Employer Network</div>
+        <div class="why-text">Direct connections with established employers in Poland and Germany who provide accommodation, medical coverage, and stable work contracts.</div>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">📋</div>
+        <div class="why-title">End-to-End Visa Support</div>
+        <div class="why-text">We manage every form, every submission, every correspondence with the Polish Embassy and VFS — so you never have to worry about paperwork.</div>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">🛡️</div>
+        <div class="why-title">Pay After Visa Approval</div>
+        <div class="why-text">The majority of our fee is collected only after your visa is approved and in hand. Our success is tied directly to yours.</div>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">🏠</div>
+        <div class="why-title">Accommodation Included</div>
+        <div class="why-text">Your employer in Poland provides housing and medical coverage — giving you the freedom to save a significant portion of your earnings.</div>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">📞</div>
+        <div class="why-title">Indian Team, Indian Support</div>
+        <div class="why-text">We are Indian, just like you. We understand your situation, speak your language, and are available to guide you every step of the way.</div>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">⚖️</div>
+        <div class="why-title">Our Mistake, Our Responsibility</div>
+        <div class="why-text">If any error in your documents is on our side, we bear the penalty — and your initial submission fee is not re-charged. Period.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Destinations -->
+  <div class="dest-strip">
+    <div class="dest-inner">
+      <div class="eyebrow" style="color:var(--gold-mid)">Where we place you</div>
+      <div class="heading" style="color:var(--white)">Your destination awaits</div>
+      <div class="dest-grid">
+        <div class="dest-card">
+          <div class="dest-flag">🇵🇱</div>
+          <div class="dest-country">Poland</div>
+          <div class="dest-desc">Our primary destination with the strongest employer network. Accommodation and medical provided. Save ₹70,000–80,000 per month after expenses.</div>
+          <div class="dest-tags">
+            <span class="dest-tag">Machine Operator</span>
+            <span class="dest-tag">Packaging</span>
+            <span class="dest-tag">Warehouse</span>
+            <span class="dest-tag">Driver</span>
+            <span class="dest-tag">Welder</span>
+          </div>
+          <div class="dest-badge">Active</div>
+        </div>
+        <div class="dest-card">
+          <div class="dest-flag">🇩🇪</div>
+          <div class="dest-country">Germany</div>
+          <div class="dest-desc">Coming soon — we are actively building employer connections in Germany for Indian workers across various sectors.</div>
+          <div class="dest-tags">
+            <span class="dest-tag">More roles soon</span>
+          </div>
+          <div class="dest-badge" style="background:rgba(255,255,255,0.05);border-color:rgba(255,255,255,0.1);color:rgba(255,255,255,0.3)">Coming Soon</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Testimonials -->
+  <div class="testimonial-strip">
+    <div class="heading" style="text-align:center;max-width:1100px;margin:0 auto 0;padding:0 32px">What our candidates say</div>
+    <div class="testimonial-grid">
+      <div class="tcard">
+        <div class="tcard-quote">"I was nervous about going to a foreign country alone. BridgeWork handled everything — I just had to show up. Now I'm saving more than I ever did in India."</div>
+        <div class="tcard-author">
+          <div class="tcard-avatar">RK</div>
+          <div><div class="tcard-name">Rajesh Kumar</div><div class="tcard-role">Machine Operator, Poland</div></div>
+        </div>
+      </div>
+      <div class="tcard">
+        <div class="tcard-quote">"The visa process seemed complicated but the team explained every step clearly. My visa came through and I couldn't be happier with my decision."</div>
+        <div class="tcard-author">
+          <div class="tcard-avatar">SM</div>
+          <div><div class="tcard-name">Suresh Mehta</div><div class="tcard-role">Warehouse Worker, Poland</div></div>
+        </div>
+      </div>
+      <div class="tcard">
+        <div class="tcard-quote">"Accommodation and medical are taken care of. I send money home every month. BridgeWork changed my family's life."</div>
+        <div class="tcard-author">
+          <div class="tcard-avatar">AP</div>
+          <div><div class="tcard-name">Amit Pandey</div><div class="tcard-role">Packaging, Poland</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CTA Strip -->
+  <div style="background:var(--navy);padding:80px 32px;text-align:center">
+    <div class="eyebrow" style="color:var(--gold-mid);margin-bottom:12px">Ready to begin?</div>
+    <div class="heading" style="color:var(--white);margin:0 auto 16px;max-width:500px">Take the first step toward your European career</div>
+    <p style="color:rgba(255,255,255,0.4);font-size:14px;font-weight:300;margin-bottom:32px">Our team will walk you through everything. No confusion, no surprises.</p>
+    <button class="btn-primary" style="font-size:15px;padding:16px 36px" onclick="showPage('contact')">Apply Now</button>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-inner">
+      <div>
+        <div class="footer-brand-name">Bridge<span>Work</span> Consultancy</div>
+        <p class="footer-tagline">Connecting Indian talent with verified European employers. Your journey to Poland and Germany starts with us.</p>
+      </div>
+      <div>
+        <div class="footer-col-title">Navigate</div>
+        <ul class="footer-links">
+          <li><a onclick="showPage('home')">Home</a></li>
+          <li><a onclick="showPage('process')">How It Works</a></li>
+          <li><a onclick="showPage('jobs')">Jobs</a></li>
+          <li><a onclick="showPage('about')">About Us</a></li>
+          <li><a onclick="showPage('contact')">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-title">Destinations</div>
+        <ul class="footer-links">
+          <li><a>Poland 🇵🇱</a></li>
+          <li><a>Germany 🇩🇪 (Soon)</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 BridgeWork Consultancy. All rights reserved.</p>
+      <p>Made with care for Indian workers</p>
+    </div>
+  </footer>
+</div>
+
+<!-- ══════════════════════════════════════════
+     PAGE: HOW IT WORKS
+══════════════════════════════════════════ -->
+<div class="page" id="page-process">
+  <div class="process-hero">
+    <div class="process-hero-inner">
+      <div class="eyebrow" style="color:var(--gold-mid)">Transparent process</div>
+      <div class="heading" style="color:var(--white)">How it works — step by step</div>
+      <p style="color:rgba(255,255,255,0.45);font-size:15px;font-weight:300;max-width:540px;margin-top:8px">No hidden steps, no surprises. Here is exactly how BridgeWork Consultancy takes you from application to landing in Poland.</p>
+      <div style="display:flex;gap:24px;margin-top:36px;flex-wrap:wrap">
+        <div style="text-align:center"><div style="font-family:'Cormorant Garamond',serif;font-size:28px;color:var(--white);font-weight:600">2</div><div style="font-size:11px;color:rgba(255,255,255,0.35);font-weight:300">Payment stages</div></div>
+        <div style="width:1px;background:rgba(255,255,255,0.08)"></div>
+        <div style="text-align:center"><div style="font-family:'Cormorant Garamond',serif;font-size:28px;color:var(--white);font-weight:600">1yr</div><div style="font-size:11px;color:rgba(255,255,255,0.35);font-weight:300">Initial work permit</div></div>
+        <div style="width:1px;background:rgba(255,255,255,0.08)"></div>
+        <div style="text-align:center"><div style="font-family:'Cormorant Garamond',serif;font-size:28px;color:var(--white);font-weight:600">Renewable</div><div style="font-size:11px;color:rgba(255,255,255,0.35);font-weight:300">Up to 2–3 years total</div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="process-body">
+    <div class="eyebrow">The journey</div>
+    <div class="heading" style="margin-bottom:32px">Your steps to Poland</div>
+
+    <!-- Step 1 -->
+    <div class="step-card">
+      <div class="step-header" onclick="toggleStep('s1')">
+        <div class="step-num">1</div>
+        <div class="step-info">
+          <div class="step-title">Initial registration & document submission</div>
+          <div class="step-tag">Duration: 1.5 – 3 months &nbsp;·&nbsp; First payment stage</div>
+        </div>
+        <div class="step-toggle open" id="toggle-s1">▼</div>
+      </div>
+      <div class="step-body open" id="body-s1">
+        <div class="step-body-inner">
+          <div class="pct-section">
+            <div class="pct-top"><span>Registration fee</span><strong>~23% of total fees — paid upfront</strong></div>
+            <div class="pct-bar"><div class="pct-fill" style="width:23%"></div></div>
+          </div>
+          <div class="info-item"><div class="info-dot"></div><div class="info-text">The initial registration fee is paid to begin the process. This fee covers HR and admin work done on your behalf.</div></div>
+          <div class="info-item"><div class="info-dot"></div><div class="info-text">BridgeWork submits your documents to the Polish government authority to apply for your <strong>Work Permit</strong>.</div></div>
+          <div class="info-item"><div class="info-dot"></div><div class="info-text">Once the work permit is approved, your employer provides official proof of <strong>accommodation and employment</strong> in Poland.</div></div>
+          <div style="margin-top:18px;font-size:12px;font-weight:500;color:var(--text-muted);margin-bottom:8px">Documents you must provide:</div>
+          <div class="doc-grid">
+            <div class="doc-item">Passport (min. 2 years validity)</div>
+            <div class="doc-item">Aadhar Card</div>
+            <div class="doc-item">10th / 12th Marksheet</div>
+            <div class="doc-item">Basic English</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Step 1.5 -->
+    <div class="step-card">
+      <div class="step-header" onclick="toggleStep('s15')">
+        <div class="step-num half">1.5</div>
+        <div class="step-info">
+          <div class="step-title">Notary stamp paper agreement</div>
+          <div class="step-tag">Provided by applicant — legal agreement</div>
+        </div>
+        <div class="step-toggle" id="toggle-s15">▼</div>
+      </div>
+      <div class="step-body" id="body-s15">
+        <div class="step-body-inner">
+          <div class="info-item"><div class="info-dot"></div><div class="info-text">You provide a <strong>notary attested stamp paper</strong> confirming that your passport and visa will remain with BridgeWork Consultancy until the visa decision is received and payment is complete.</div></div>
+          <div class="highlight-note">This protects both parties and ensures complete transparency in document handling. Your passport is always safe with us.</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Step 2 -->
+    <div class="step-card">
+      <div class="step-header" onclick="toggleStep('s2')">
+        <div class="step-num">2</div>
+        <div class="step-info">
+          <div class="step-title">Polish Embassy document verification</div>
+          <div class="step-tag">Handled entirely by BridgeWork</div>
+        </div>
+        <div class="step-toggle" id="toggle-s2">▼</div>
+      </div>
+      <div class="step-body" id="body-s2">
+        <div class="step-body-inner">
+          <div class="info-item"><div class="info-dot"></div><div class="info-text">Your documents are submitted through the <strong>official Polish Embassy portal</strong> for legal verification.</div></div>
+          <div class="info-item"><div class="info-dot"></div><div class="info-text">The Embassy issues an official approval confirming all documents are authentic and legally valid.</div></div>
+          <div class="info-item"><div class="info-dot"></div><div class="info-text">You simply wait — BridgeWork manages all correspondence during this stage.</div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Step 3 -->
+    <div class="step-card">
+      <div class="step-header" onclick="toggleStep('s3')">
+        <div class="step-num">3</div>
+        <div class="step-info">
+          <div class="step-title">Await VFS appointment date</div>
+          <div class="step-tag">Email notification from VFS Global</div>
+        </div>
+        <div class="step-toggle" id="toggle-s3">▼</div>
+      </div>
+      <div class="step-body" id="body-s3">
+        <div class="step-body-inner">
+          <div class="info-item"><div class="info-dot"></div><div class="info-text">After embassy approval, an appointment is scheduled at a <strong>VFS Global visa center</strong>.</div></div>
+          <div class="info-item"><div class="info-dot"></div><div class="info-text">The appointment date arrives by <strong>email to the registered applicant address</strong>.</div></div>
+          <div class="info-item"><div class="info-dot"></div><div class="info-text">BridgeWork fills out all VFS forms on your behalf to eliminate risk of errors.</div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Step 4 -->
+    <div class="step-card">
+      <div class="step-header" onclick="toggleStep('s4')">
+        <div class="step-num">4</div>
+        <div class="step-info">
+          <div class="step-title">Visit VFS center with original documents</div>
+          <div class="step-tag">You attend in person on appointment date</div>
+        </div>
+        <div class="step-toggle" id="toggle-s4">▼</div>
+      </div>
+      <div class="step-body" id="body-s4">
+        <div class="step-body-inner">
+          <div class="info-item"><div class="info-dot"></div><div class="info-text">On your appointment date, attend the VFS center with <strong>original documents + 1 photocopy</strong> of each.</div></div>
+          <div class="info-item"><div class="info-dot"></div><div class="info-text">The <strong>document return address is set to BridgeWork's office</strong> — so your visa and passport are received by us, ensuring complete security.</div></div>
+          <div class="highlight-note">If any error is found in documents that is attributable to us, BridgeWork bears the penalty and the initial submission fee is not re-charged.</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Step 5 -->
+    <div class="step-card">
+      <div class="step-header" onclick="toggleStep('s5')">
+        <div class="step-num">5</div>
+        <div class="step-info">
+          <div class="step-title">Wait for embassy decision</div>
+          <div class="step-tag">Final review by Polish Embassy</div>
+        </div>
+        <div class="step-toggle" id="toggle-s5">▼</div>
+      </div>
+      <div class="step-body" id="body-s5">
+        <div class="step-body-inner">
+          <div class="info-item"><div class="info-dot"></div><div class="info-text">After VFS submission, documents are reviewed by the Polish Embassy for a final decision.</div></div>
+          <div class="info-item"><div class="info-dot"></div><div class="info-text">BridgeWork monitors the application status and keeps you updated throughout this period.</div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Step 6 -->
+    <div class="step-card">
+      <div class="step-header" onclick="toggleStep('s6')">
+        <div class="step-num">6</div>
+        <div class="step-info">
+          <div class="step-title">Remaining fee paid after visa approval</div>
+          <div class="step-tag">Balance due only on success</div>
+        </div>
+        <div class="step-toggle" id="toggle-s6">▼</div>
+      </div>
+      <div class="step-body" id="body-s6">
+        <div class="step-body-inner">
+          <div class="pct-section">
+            <div class="pct-top"><span>Remaining balance</span><strong>~77% of total fees — paid after visa</strong></div>
+            <div class="pct-bar"><div class="pct-fill" style="width:77%"></div></div>
+          </div>
+          <div class="info-item"><div class="info-dot"></div><div class="info-text"><strong>The remaining fees are paid only after your visa is approved</strong> — you do not pay the balance until you have the visa confirmed.</div></div>
+          <div class="info-item"><div class="info-dot"></div><div class="info-text">VFS center fees are paid separately at the time of your appointment.</div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Step 7 -->
+    <div class="step-card" style="border-color:var(--border-gold-strong)">
+      <div class="step-header" onclick="toggleStep('s7')">
+        <div class="step-num final">7</div>
+        <div class="step-info">
+          <div class="step-title">Fly to Poland — begin your new journey</div>
+          <div class="step-tag">Initial work permit: 1 year (renewable, up to 2–3 yrs) &nbsp;·&nbsp; Visa: 1 year, renewed annually</div>
+        </div>
+        <div class="step-toggle" id="toggle-s7">▼</div>
+      </div>
+      <div class="step-body" id="body-s7">
+        <div class="step-body-inner">
+          <div class="info-item"><div class="info-dot"></div><div class="info-text">Your <strong>initial work permit is for 1 year</strong>, renewable easily — with a total validity of up to 2–3 years. Your work visa is also issued for 1 year and renews each subsequent year.</div></div>
+          <div class="info-item"><div class="info-dot"></div><div class="info-text">Accommodation and medical expenses are fully covered by your employer in Poland.</div></div>
+          <div class="info-item"><div class="info-dot"></div><div class="info-text">After covering food and personal expenses, candidates typically <strong>save ₹70,000–₹80,000 per month</strong>.</div></div>
+        </div>
+      </div>
+    </div>
+
+      <div class="step-summary">
+      <div class="sum-card"><div class="sum-num">2</div><div class="sum-lbl">Payment stages</div><div class="sum-detail">Part 1 upfront · Part 2 after visa</div></div>
+      <div class="sum-card"><div class="sum-num">1yr</div><div class="sum-lbl">Initial work permit</div><div class="sum-detail">Easily renewable, up to 2–3 years total</div></div>
+      <div class="sum-card"><div class="sum-num">1yr+</div><div class="sum-lbl">Visa, renewed yearly</div><div class="sum-detail">Simple annual renewal</div></div>
+    </div>
+
+    <div style="text-align:center;margin-top:48px">
+      <button class="btn-primary" style="font-size:15px;padding:14px 32px" onclick="showPage('contact')">Start Your Application</button>
+    </div>
+  </div>
+
+  <footer>
+    <div class="footer-inner">
+      <div><div class="footer-brand-name">Bridge<span>Work</span> Consultancy</div><p class="footer-tagline">Connecting Indian talent with verified European employers.</p></div>
+      <div><div class="footer-col-title">Navigate</div><ul class="footer-links"><li><a onclick="showPage('home')">Home</a></li><li><a onclick="showPage('process')">How It Works</a></li><li><a onclick="showPage('jobs')">Jobs</a></li><li><a onclick="showPage('about')">About Us</a></li><li><a onclick="showPage('contact')">Contact</a></li></ul></div>
+      <div><div class="footer-col-title">Destinations</div><ul class="footer-links"><li><a>Poland 🇵🇱</a></li><li><a>Germany 🇩🇪 (Soon)</a></li></ul></div>
+    </div>
+    <div class="footer-bottom"><p>© 2025 BridgeWork Consultancy. All rights reserved.</p></div>
+  </footer>
+</div>
+
+<!-- ══════════════════════════════════════════
+     PAGE: JOBS
+══════════════════════════════════════════ -->
+<div class="page" id="page-jobs">
+  <div class="jobs-hero">
+    <div style="max-width:1100px;margin:0 auto">
+      <div class="eyebrow" style="color:var(--gold-mid)">Opportunities</div>
+      <div class="heading" style="color:var(--white)">Jobs available in Poland</div>
+      <p style="color:rgba(255,255,255,0.45);font-size:15px;font-weight:300;max-width:500px;margin-top:8px">All positions include employer-provided accommodation and medical coverage. No prior European experience needed.</p>
+    </div>
+  </div>
+
+  <div class="jobs-grid">
+    <div class="eyebrow">Open positions</div>
+    <div class="heading" style="margin-bottom:32px">Find your role</div>
+
+    <div class="job-card">
+      <div class="job-left">
+        <div class="job-title">Machine Operator</div>
+        <div class="job-desc">Work in a modern manufacturing environment operating machines. Full training provided on-site. No prior experience required to apply.</div>
+        <div class="job-tags">
+          <span class="job-tag good">No experience needed</span>
+          <span class="job-tag">Poland</span>
+          <span class="job-tag">Manufacturing</span>
+        </div>
+      </div>
+      <div class="job-right"><button class="job-apply-btn" onclick="showPage('contact')">Apply Now</button></div>
+    </div>
+
+    <div class="job-card">
+      <div class="job-left">
+        <div class="job-title">Packaging</div>
+        <div class="job-desc">Work in a packaging facility with structured shifts and a stable team environment. Suitable for anyone with a good work ethic and willingness to learn.</div>
+        <div class="job-tags">
+          <span class="job-tag good">No experience needed</span>
+          <span class="job-tag">Poland</span>
+          <span class="job-tag">Production</span>
+        </div>
+      </div>
+      <div class="job-right"><button class="job-apply-btn" onclick="showPage('contact')">Apply Now</button></div>
+    </div>
+
+    <div class="job-card">
+      <div class="job-left">
+        <div class="job-title">Warehouse Worker</div>
+        <div class="job-desc">Handle inventory, picking, packing, and logistics operations in a large warehouse. Physical fitness helpful. No formal qualifications required.</div>
+        <div class="job-tags">
+          <span class="job-tag good">No experience needed</span>
+          <span class="job-tag">Poland</span>
+          <span class="job-tag">Logistics</span>
+        </div>
+      </div>
+      <div class="job-right"><button class="job-apply-btn" onclick="showPage('contact')">Apply Now</button></div>
+    </div>
+
+    <div class="job-card">
+      <div class="job-left">
+        <div class="job-title">Driver (Heavy Vehicle)</div>
+        <div class="job-desc">For candidates holding a valid heavy vehicle / commercial driving licence in India. Pay is based on experience and licence category.</div>
+        <div class="job-tags">
+          <span class="job-tag" style="background:rgba(184,134,11,0.08);border-color:rgba(184,134,11,0.2);color:var(--gold)">Heavy licence required</span>
+          <span class="job-tag">Poland</span>
+          <span class="job-tag">Transport</span>
+        </div>
+      </div>
+      <div class="job-right"><button class="job-apply-btn" onclick="showPage('contact')">Apply Now</button></div>
+    </div>
+
+    <div class="job-card">
+      <div class="job-left">
+        <div class="job-title">Welder</div>
+        <div class="job-desc">Experienced welders are in high demand. A skills assessment test will be conducted. Pay is determined based on your test results and level of expertise.</div>
+        <div class="job-tags">
+          <span class="job-tag" style="background:rgba(184,134,11,0.08);border-color:rgba(184,134,11,0.2);color:var(--gold)">Skills test required</span>
+          <span class="job-tag">Poland</span>
+          <span class="job-tag">Skilled Trade</span>
+        </div>
+      </div>
+      <div class="job-right"><button class="job-apply-btn" onclick="showPage('contact')">Apply Now</button></div>
+    </div>
+  </div>
+
+  <div class="included-strip">
+    <div class="included-inner">
+      <div class="eyebrow" style="color:var(--gold-mid)">What's included</div>
+      <div class="heading" style="color:var(--white)">Benefits for all positions</div>
+      <div class="included-grid">
+        <div class="inc-card">
+          <div class="inc-icon">🏠</div>
+          <div class="inc-title">Accommodation</div>
+          <div class="inc-desc">Housing in Poland provided and paid for by your employer throughout your contract.</div>
+        </div>
+        <div class="inc-card">
+          <div class="inc-icon">🏥</div>
+          <div class="inc-title">Medical Coverage</div>
+          <div class="inc-desc">Medical facilities and health coverage provided by your employer in Poland.</div>
+        </div>
+        <div class="inc-card">
+          <div class="inc-icon">📋</div>
+          <div class="inc-title">Verified Contract</div>
+          <div class="inc-desc">All employment contracts are verified and legal — full transparency before you travel.</div>
+        </div>
+        <div class="inc-card">
+          <div class="inc-icon">🛡️</div>
+          <div class="inc-title">Visa Managed by Us</div>
+          <div class="inc-desc">Work permit and visa handled entirely by BridgeWork — no stress for you.</div>
+        </div>
+      </div>
+      <div class="savings-card">
+        <div class="savings-title">Expected monthly savings</div>
+        <div class="savings-text">Since accommodation and medical are covered by your employer, your main expense is food. After food and personal costs, most of our placed workers comfortably save <strong style="color:var(--gold-light)">₹70,000–₹80,000 per month</strong>. That is money sent home or saved for your future.</div>
+      </div>
+    </div>
+  </div>
+
+  <div style="background:var(--navy);padding:64px 32px;text-align:center">
+    <div class="heading" style="color:var(--white);margin-bottom:12px">Don't see your role listed?</div>
+    <p style="color:rgba(255,255,255,0.4);font-size:14px;font-weight:300;margin-bottom:28px">We are constantly adding new positions. Get in touch and we'll match you to the right opportunity.</p>
+    <button class="btn-primary" onclick="showPage('contact')">Contact Us</button>
+  </div>
+
+  <footer>
+    <div class="footer-inner">
+      <div><div class="footer-brand-name">Bridge<span>Work</span> Consultancy</div><p class="footer-tagline">Connecting Indian talent with verified European employers.</p></div>
+      <div><div class="footer-col-title">Navigate</div><ul class="footer-links"><li><a onclick="showPage('home')">Home</a></li><li><a onclick="showPage('process')">How It Works</a></li><li><a onclick="showPage('jobs')">Jobs</a></li><li><a onclick="showPage('about')">About Us</a></li><li><a onclick="showPage('contact')">Contact</a></li></ul></div>
+      <div><div class="footer-col-title">Destinations</div><ul class="footer-links"><li><a>Poland 🇵🇱</a></li><li><a>Germany 🇩🇪 (Soon)</a></li></ul></div>
+    </div>
+    <div class="footer-bottom"><p>© 2025 BridgeWork Consultancy. All rights reserved.</p></div>
+  </footer>
+</div>
+
+<!-- ══════════════════════════════════════════
+     PAGE: ABOUT
+══════════════════════════════════════════ -->
+<div class="page" id="page-about">
+  <div class="about-hero">
+    <div style="max-width:1100px;margin:0 auto">
+      <div class="eyebrow" style="color:var(--gold-mid)">Our story</div>
+      <div class="heading" style="color:var(--white)">Built by Indians,<br>for Indians</div>
+      <p style="color:rgba(255,255,255,0.45);font-size:15px;font-weight:300;max-width:500px;margin-top:8px">BridgeWork Consultancy was founded with a simple mission — make it genuinely possible for Indian workers to build better lives in Europe.</p>
+    </div>
+  </div>
+
+  <div class="about-body">
+    <div class="about-story">
+      <div class="about-story-text">
+        <div class="eyebrow">Who we are</div>
+        <div class="heading" style="font-size:32px;margin-bottom:20px">A bridge between two worlds</div>
+        <p>BridgeWork Consultancy was founded by Rahul and Hitesh — two Indians who saw a real gap: verified European employers looking for reliable workers, and skilled Indian workers looking for a genuine opportunity abroad, with no safe or clear way to connect.</p>
+        <p>We have built direct relationships with employers in Poland — employers who provide accommodation, medical coverage, and stable contracts. We handle the entire visa and work permit process so you never have to figure it out alone.</p>
+        <p>We know what it feels like to navigate an unfamiliar system. That is why we guide every candidate personally, in a language they understand, with complete transparency at every step.</p>
+        <div class="about-values" style="margin-top:24px">
+          <div class="about-val"><div class="about-val-dot"></div><div class="about-val-text"><strong>Transparency</strong> — No hidden fees, no surprise steps. Everything is explained clearly before you commit.</div></div>
+          <div class="about-val"><div class="about-val-dot"></div><div class="about-val-text"><strong>Accountability</strong> — If a mistake is ours, we bear the consequence. We don't pass costs onto candidates for our errors.</div></div>
+          <div class="about-val"><div class="about-val-dot"></div><div class="about-val-text"><strong>Genuine opportunity</strong> — We only place workers with employers we have personally verified and trust.</div></div>
+        </div>
+      </div>
+      <div>
+        <div class="eyebrow" style="margin-bottom:16px">Our founders</div>
+        <div class="about-founders">
+          <div class="founder-card">
+            <div class="founder-avatar">R</div>
+            <div class="founder-name">Rahul</div>
+            <div class="founder-role">Co-Founder</div>
+            <div class="founder-bio">Manages employer relationships in Poland and Germany, and oversees candidate placement and support.</div>
+          </div>
+          <div class="founder-card">
+            <div class="founder-avatar">H</div>
+            <div class="founder-name">Hitesh</div>
+            <div class="founder-role">Co-Founder</div>
+            <div class="founder-bio">Leads the visa and documentation process, ensuring every application is filed correctly and on time.</div>
+          </div>
+        </div>
+        <div class="about-promise" style="margin-top:16px">
+          <div class="about-promise-title">Our commitment to you</div>
+          <div class="about-promise-text">We take on your application as if it were our own. If an error is ours, we bear the penalty. The majority of our fee is collected only after you hold the visa. Your success is how we measure ours.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div style="background:var(--navy);padding:64px 32px;text-align:center">
+    <div class="heading" style="color:var(--white);margin-bottom:12px">Have questions for us?</div>
+    <p style="color:rgba(255,255,255,0.4);font-size:14px;font-weight:300;margin-bottom:28px">We are happy to speak with you before you commit to anything.</p>
+    <button class="btn-primary" onclick="showPage('contact')">Get in Touch</button>
+  </div>
+
+  <footer>
+    <div class="footer-inner">
+      <div><div class="footer-brand-name">Bridge<span>Work</span> Consultancy</div><p class="footer-tagline">Connecting Indian talent with verified European employers.</p></div>
+      <div><div class="footer-col-title">Navigate</div><ul class="footer-links"><li><a onclick="showPage('home')">Home</a></li><li><a onclick="showPage('process')">How It Works</a></li><li><a onclick="showPage('jobs')">Jobs</a></li><li><a onclick="showPage('about')">About Us</a></li><li><a onclick="showPage('contact')">Contact</a></li></ul></div>
+      <div><div class="footer-col-title">Destinations</div><ul class="footer-links"><li><a>Poland 🇵🇱</a></li><li><a>Germany 🇩🇪 (Soon)</a></li></ul></div>
+    </div>
+    <div class="footer-bottom"><p>© 2025 BridgeWork Consultancy. All rights reserved.</p></div>
+  </footer>
+</div>
+
+<!-- ══════════════════════════════════════════
+     PAGE: CONTACT
+══════════════════════════════════════════ -->
+<div class="page" id="page-contact">
+  <div class="contact-hero">
+    <div style="max-width:1100px;margin:0 auto">
+      <div class="eyebrow" style="color:var(--gold-mid)">Get in touch</div>
+      <div class="heading" style="color:var(--white)">Apply or ask us anything</div>
+      <p style="color:rgba(255,255,255,0.45);font-size:15px;font-weight:300;max-width:500px;margin-top:8px">Whether you want to apply or just have questions — we are here. No pressure, no commitments, just an honest conversation.</p>
+    </div>
+  </div>
+
+  <div class="contact-body">
+    <div class="contact-info">
+      <div class="contact-info-title">Talk to us directly</div>
+
+      <div style="font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--gold);font-weight:500;margin-bottom:14px">🇮🇳 Main Office — India</div>
+
+      <div class="contact-method">
+        <div class="contact-method-icon">👤</div>
+        <div>
+          <div class="contact-method-title">Rahul Garg</div>
+          <div class="contact-method-val"><a href="tel:+919213636868">+91 92136 36868</a></div>
+        </div>
+      </div>
+
+      <div class="contact-method">
+        <div class="contact-method-icon">📍</div>
+        <div>
+          <div class="contact-method-title">Office Address</div>
+          <div class="contact-method-val">103 Paschim Enclave,<br>New Delhi, India — 110087</div>
+        </div>
+      </div>
+
+      <button class="whatsapp-btn" onclick="window.open('https://wa.me/919213636868','_blank')">
+        <span style="font-size:18px">💬</span> WhatsApp Rahul
+      </button>
+
+      <div style="height:28px;border-left:1px dashed var(--border-gold);margin:20px 0 20px 19px"></div>
+
+      <div style="font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--gold);font-weight:500;margin-bottom:14px">🇵🇱 Contact in Poland</div>
+
+      <div class="contact-method">
+        <div class="contact-method-icon">👤</div>
+        <div>
+          <div class="contact-method-title">Hitesh Kumar Soni</div>
+          <div class="contact-method-val"><a href="tel:+48739079606">+48 739 079 606</a></div>
+        </div>
+      </div>
+
+      <div class="contact-method">
+        <div class="contact-method-icon">📍</div>
+        <div>
+          <div class="contact-method-title">Poland Office</div>
+          <div class="contact-method-val">Lodz, Poland</div>
+        </div>
+      </div>
+
+      <button class="whatsapp-btn" style="background:#0077b5;margin-top:0" onclick="window.open('https://wa.me/48739079606','_blank')">
+        <span style="font-size:18px">💬</span> WhatsApp Hitesh
+      </button>
+
+      <div style="margin-top:24px;background:var(--gold-pale);border:1px solid var(--border-gold-strong);border-radius:var(--radius);padding:18px">
+        <div style="font-size:13px;font-weight:500;color:var(--navy);margin-bottom:6px">We work with candidates from all over India</div>
+        <div style="font-size:12px;color:var(--text-muted);font-weight:300;line-height:1.6">Whether you are from Delhi, Punjab, UP, Bihar, Rajasthan or anywhere else — we welcome your application.</div>
+      </div>
+    </div>
+
+    <div class="form-card">
+      <div class="form-title">Application Form</div>
+      <div class="form-sub">Fill this out and we will contact you within 24 hours</div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label class="form-label">Full Name</label>
+          <input class="form-input" type="text" placeholder="Your full name" id="f-name">
+        </div>
+        <div class="form-group">
+          <label class="form-label">Age</label>
+          <input class="form-input" type="number" placeholder="Your age" id="f-age">
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label class="form-label">Phone / WhatsApp</label>
+          <input class="form-input" type="tel" placeholder="+91 00000 00000" id="f-phone">
+        </div>
+        <div class="form-group">
+          <label class="form-label">State</label>
+          <input class="form-input" type="text" placeholder="Your state in India" id="f-state">
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label class="form-label">Job Role You're Interested In</label>
+        <select class="form-select" id="f-role">
+          <option value="">Select a role...</option>
+          <option>Machine Operator</option>
+          <option>Packaging</option>
+          <option>Warehouse Worker</option>
+          <option>Driver (Heavy Vehicle)</option>
+          <option>Welder</option>
+          <option>Not sure yet</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label class="form-label">Work Experience (if any)</label>
+        <input class="form-input" type="text" placeholder="e.g. 2 years in manufacturing, no experience, etc." id="f-exp">
+      </div>
+
+      <div class="form-group">
+        <label class="form-label">Passport Status</label>
+        <select class="form-select" id="f-passport">
+          <option value="">Select...</option>
+          <option>I have a valid passport (2+ years)</option>
+          <option>My passport is expiring soon</option>
+          <option>I don't have a passport yet</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label class="form-label">Any questions or message (optional)</label>
+        <textarea class="form-textarea" placeholder="Write anything you'd like us to know..." id="f-msg"></textarea>
+      </div>
+
+      <button class="form-submit" onclick="submitForm()">Submit Application</button>
+      <div class="form-note">We will contact you via WhatsApp or phone within 24 hours of receiving your form.</div>
+      <div class="form-success" id="form-success">✅ Thank you! We have received your application and will be in touch within 24 hours.</div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="footer-inner">
+      <div><div class="footer-brand-name">Bridge<span>Work</span> Consultancy</div><p class="footer-tagline">Connecting Indian talent with verified European employers.</p></div>
+      <div><div class="footer-col-title">Navigate</div><ul class="footer-links"><li><a onclick="showPage('home')">Home</a></li><li><a onclick="showPage('process')">How It Works</a></li><li><a onclick="showPage('jobs')">Jobs</a></li><li><a onclick="showPage('about')">About Us</a></li><li><a onclick="showPage('contact')">Contact</a></li></ul></div>
+      <div><div class="footer-col-title">Destinations</div><ul class="footer-links"><li><a>Poland 🇵🇱</a></li><li><a>Germany 🇩🇪 (Soon)</a></li></ul></div>
+    </div>
+    <div class="footer-bottom"><p>© 2025 BridgeWork Consultancy. All rights reserved.</p></div>
+  </footer>
+</div>
+
+<script>
+function showPage(id){
+  document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+  document.getElementById('page-'+id).classList.add('active');
+  document.querySelectorAll('.nav-links a').forEach(a=>a.classList.remove('active'));
+  const navEl=document.getElementById('nav-'+id);
+  if(navEl)navEl.classList.add('active');
+  window.scrollTo({top:0,behavior:'smooth'});
+  document.getElementById('navLinks').classList.remove('open');
+}
+function toggleMenu(){
+  document.getElementById('navLinks').classList.toggle('open');
+}
+function toggleStep(id){
+  const body=document.getElementById('body-'+id);
+  const tog=document.getElementById('toggle-'+id);
+  const isOpen=body.classList.toggle('open');
+  tog.classList.toggle('open',isOpen);
+}
+function submitForm(){
+  const name=document.getElementById('f-name').value.trim();
+  const phone=document.getElementById('f-phone').value.trim();
+  if(!name||!phone){alert('Please enter your name and phone number.');return;}
+  document.getElementById('form-success').style.display='block';
+  document.querySelector('.form-submit').style.display='none';
+}
+// Open step 1 by default on process page
+document.addEventListener('DOMContentLoaded',()=>{});
+</script>
+</body>
+</html>
